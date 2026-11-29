@@ -9,7 +9,7 @@ New versions first. Downloads: [Download page]({{ '/download/' | relative_url }}
 
 ## 0.6.1 · 27 November 2026 {#v061}
 
-Android APKs and the Windows zip. [Files for 0.6.1]({{ gh }}/v0.6.1). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone stay on 0.5.0 until the next Mac build.
+Android APKs, the Windows zip, Mac (zip, DMG) and iPhone/iPad (.ipa). [Files for 0.6.1]({{ gh }}/v0.6.1) · Mac and iPhone: [Mac & iPhone]({{ '/apple/' | relative_url }}). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates; on Mac, 0.4.0 and later (**Download and install**); on iPhone, SideStore → Update.
 
 **Changed**
 - Learn → Create with AI → **From a topic** (was *Research a topic*) works with [your own AI server]({{ '/guide/own-server/' | relative_url }}), the on-device model and every key: the AI writes the lessons from what the model knows, one at a time, without web search and without sources (the screen says so). With a Claude or OpenAI key it still searches the web and links sources.
@@ -20,7 +20,7 @@ Android APKs and the Windows zip. [Files for 0.6.1]({{ gh }}/v0.6.1). On Android
 
 ## 0.6.0 · 26 November 2026 {#v060}
 
-Android APKs and the Windows zip. [Files for 0.6.0]({{ gh }}/v0.6.0). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone: 0.6.0 follows from the Mac build; until then they stay on 0.5.0.
+Android APKs and the Windows zip. [Files for 0.6.0]({{ gh }}/v0.6.0). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone went from 0.5.0 straight to [0.6.1](#v061), which includes everything here.
 
 **Added**
 - **Food tracker.** A **Food** card on Today: "1,240 of 2,000 kcal · 760 left", with protein / carbs / fat when known. Add food by **photo** (your AI lists what it sees with calories; check and **Save**), in words ("2 eggs and toast"), as "Oatmeal 350", or from a recent food in one tap. The **Food** screen shows each day by meal and **Stats** for 7 or 30 days. Guide: [Food]({{ '/guide/food/' | relative_url }}).
