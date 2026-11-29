@@ -3,14 +3,14 @@
   <channel>
     <title>DailyFixer</title>
     <item>
-      <title>DailyFixer 0.5.0</title>
-      <pubDate>Thu, 19 Nov 2026 14:42:58 +0000</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <title>DailyFixer 0.6.1</title>
+      <pubDate>Sun, 29 Nov 2026 11:37:23 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://sgmasters.github.io/dailyfixer-site/releases/</sparkle:releaseNotesLink>
-      <description><![CDATA[<p>DailyFixer 0.5.0 for Mac and iPhone. Release notes: https://sgmasters.github.io/dailyfixer-site/releases/</p>]]></description>
-      <enclosure url="https://github.com/sgmasters/dailyfixer-site/releases/download/v0.5.0/DailyFixer-0.5.0-macos.zip" sparkle:edSignature="ssZrv/m/79omwE1lhUJ/uNvyKUkmJYiSwJrSeXOAExDv6F12jJSBLJsxtyGk6JOiSbVHb/ByXjWo4j910bntCA==" length="29281629" type="application/octet-stream"/>
+      <description><![CDATA[<p>DailyFixer 0.6.1 for Mac and iPhone. Release notes: https://sgmasters.github.io/dailyfixer-site/releases/</p>]]></description>
+      <enclosure url="https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.1/DailyFixer-0.6.1-macos.zip" sparkle:edSignature="CgzdHq2SGIv4gVBQBfo1ttiD5h7K98UD2ZUXVQ5ts7KmRuOntV+bkgcA/3OgjsCWI+QCFwW6jaoyxGXbpvFiCg==" length="30429393" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
