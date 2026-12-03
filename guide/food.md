@@ -32,7 +32,7 @@ From version **0.6.2**: the barcode button sits next to the camera on the Food c
 | **From photo** | a gallery photo with a barcode (Android, iPhone, Mac) |
 | **Type the number** | the digits under the bars; the only way on Windows and Linux |
 | Product screen | name, brand, values per 100 g; amount as the pack serving, 100 g or your grams; calories and protein / carbs / fat update as you type; meal; **Save** (Undo right after) |
-| Product logged before | found in your own entries first, even offline; nothing is sent |
+| Product logged before | found in your own entries first ("From your earlier entries"), even offline; nothing is sent. Since 0.6.3 it shows the exact values per 100 g from the pack, also after a small portion (Nutella after 15 g: protein 6.3 g, not 6 g); if you corrected the entry, your numbers are used. A product logged on another device: values worked out from that entry |
 | Not found / no connection | **Enter from label** (kcal and macros per 100 g from the pack), or describe it in words, or take a photo |
 
 Product data comes from [Open Food Facts](https://world.openfoodfacts.org), a free database filled in by volunteers (shown as "Data: Open Food Facts (ODbL)"). Only the barcode digits are sent ([privacy]({{ '/privacy' | relative_url }})). Values on the pack win: if they differ, edit the entry.
