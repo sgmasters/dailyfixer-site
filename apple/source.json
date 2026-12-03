@@ -18,6 +18,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.6.2",
+          "buildVersion": "13",
+          "date": "2026-12-03",
+          "localizedDescription": "DailyFixer 0.6.2 for Mac and iPhone. Release notes: https://sgmasters.github.io/dailyfixer-site/releases/",
+          "downloadURL": "https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.2/DailyFixer-0.6.2.ipa",
+          "size": 13350341,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.6.1",
           "buildVersion": "12",
           "date": "2026-11-29",
