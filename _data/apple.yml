@@ -1,6 +1,6 @@
 # Mac + iPhone builds (ADR-0020): written by app/tool/release_apple_site.sh.
-version: "0.6.2"
-mac_zip: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.2/DailyFixer-0.6.2-macos.zip
-mac_dmg: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.2/DailyFixer-0.6.2-macos.dmg
-ios_ipa: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.2/DailyFixer-0.6.2.ipa
-sums: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.2/SHA256SUMS-apple.txt
+version: "0.6.3"
+mac_zip: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.3/DailyFixer-0.6.3-macos.zip
+mac_dmg: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.3/DailyFixer-0.6.3-macos.dmg
+ios_ipa: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.3/DailyFixer-0.6.3.ipa
+sums: https://github.com/sgmasters/dailyfixer-site/releases/download/v0.6.3/SHA256SUMS-apple.txt
