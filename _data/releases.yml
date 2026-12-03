@@ -5,6 +5,10 @@
 # files: false = notes are out but the APKs are not on this repo's Releases yet; the
 # Download page then offers the newest release that has files. Remove the line once
 # the release exists here.
+- version: 0.6.3
+  date: 2026-12-03
+  windows: true
+  summary: Rescanning a product you logged before shows the exact values per 100 g from the pack, not ones worked out from a small portion.
 - version: 0.6.2
   date: 2026-12-03
   windows: true

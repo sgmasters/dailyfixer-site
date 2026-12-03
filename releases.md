@@ -7,6 +7,13 @@ New versions first. Downloads: [Download page]({{ '/download/' | relative_url }}
 
 {% capture gh %}https://github.com/{{ site.releases_repo }}/releases/tag{% endcapture %}
 
+## 0.6.3 · 3 December 2026 {#v063}
+
+Android APKs and the Windows zip. [Files for 0.6.3]({{ gh }}/v0.6.3). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone stay on [0.6.1](#v061) for now.
+
+**Fixed**
+- Scanning a product you logged before showed slightly wrong values per 100 g when the earlier portion was small (Nutella after 15 g: protein 6 g instead of 6.3). The values from the pack are now kept on the device; if you corrected the entry yourself, your numbers are used.
+
 ## 0.6.2 · 3 December 2026 {#v062}
 
 Android APKs and the Windows zip. [Files for 0.6.2]({{ gh }}/v0.6.2). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone stay on [0.6.1](#v061) for now.
