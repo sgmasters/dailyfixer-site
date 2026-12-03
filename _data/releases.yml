@@ -5,6 +5,10 @@
 # files: false = notes are out but the APKs are not on this repo's Releases yet; the
 # Download page then offers the newest release that has files. Remove the line once
 # the release exists here.
+- version: 0.6.2
+  date: 2026-12-03
+  windows: true
+  summary: Barcodes for packaged food (camera, photo or typed digits, product data from Open Food Facts) and protein / carbs / fat with one decimal.
 - version: 0.6.1
   date: 2026-11-27
   windows: true

@@ -23,6 +23,7 @@ DailyFixer is a free daily planner without ads. It is built so that your data st
 - **No ads, no analytics, no tracking, no crash-reporting services.**
 - Cloud sync is optional. When you turn it on, files go to **your own** Google Drive app folder and are **end-to-end encrypted** with your passphrase before they leave the device.
 - Telegram, AI and Microsoft features are **off until you turn them on**, and then send only the text they need.
+- A scanned **food barcode** is looked up at Open Food Facts with only its digits; the camera image stays on the device.
 - The **update check** asks this site once a day which version is the latest; it sends nothing about you (details below).
 
 ## Data stored on your device
@@ -69,6 +70,9 @@ AI is off by default.
 - **My server** mode (version 0.4) sends the same request text only to the server address you enter, for example Ollama or LM Studio on your own computer, reached over your home network or Tailscale. Nobody else receives it, and DailyFixer never falls back to a cloud provider in this mode. An optional server API key stays in your device's secure storage. Tailscale's own privacy policy applies to its network; the requests travel encrypted between your devices.
 - **Food photos** (version 0.6): when you take or choose a photo to estimate calories, it is shrunk and sent once to the AI engine your mode uses (your own key's provider, your own server, or a local engine), then dropped. DailyFixer never stores the photo. Before the first photo goes to a cloud provider, the app names it. A food description you type or say is sent like any other request.
 
+## Optional: food barcodes
+From version 0.6.2 you can scan the barcode on packaged food. The camera image is read **on the device** (Google ML Kit on Android, Apple Vision on iPhone and Mac) and never leaves it. If the product is not already in your own food entries, the app asks [Open Food Facts](https://world.openfoodfacts.org) for it: the request contains only the barcode digits and the app name and version (no account, no device id, no other data). Open Food Facts receives your IP address and the time, as for any visit ([Open Food Facts privacy policy](https://world.openfoodfacts.org/privacy)). Product data is published by Open Food Facts under the Open Database License. Nothing is sent when you type a product yourself.
+
 ## Voice input
 You choose the voice engine per device (Settings → Language & voice):
 - **System speech recognition** (default on Android, iOS and macOS): depending on your device settings, the OS vendor (Google or Apple) may process the audio.
@@ -106,6 +110,7 @@ DailyFixer — бесплатный планировщик дня без рек�
 - **Нет рекламы, аналитики, отслеживания и сервисов отчётов о сбоях.**
 - Облачная синхронизация необязательна. Если её включить, файлы попадают в **собственную** папку приложения на Google Диске пользователя и **шифруются сквозным шифрованием** паролем пользователя ещё на устройстве.
 - Telegram, ИИ и Microsoft **выключены, пока их не включить**, и отправляют только нужный текст.
+- Отсканированный **штрихкод продукта** ищется в Open Food Facts только по цифрам; изображение с камеры остаётся на устройстве.
 - **Проверка обновлений** раз в день спрашивает у этого сайта номер последней версии и ничего не сообщает о пользователе (подробнее ниже).
 
 ## Данные на устройстве
@@ -151,6 +156,9 @@ DailyFixer — бесплатный планировщик дня без рек�
 - **Режим исследования** (только ключ Claude или OpenAI) отправляет тему, уровень и число уроков; провайдер ищет материалы в интернете.
 - Режим **«Мой сервер»** (версия 0.4) отправляет тот же текст запроса только по адресу сервера, который вы ввели, например Ollama или LM Studio на вашем компьютере, доступном через домашнюю сеть или Tailscale. Больше никто его не получает, и в этом режиме DailyFixer никогда не переключается на облачного провайдера. Необязательный ключ API сервера хранится в защищённом хранилище устройства. К сети Tailscale применяется её собственная политика конфиденциальности; между вашими устройствами запросы идут в зашифрованном виде.
 - **Фото еды** (версия 0.6): снимок, который вы делаете или выбираете для оценки калорий, уменьшается и один раз отправляется движку ИИ вашего режима (провайдеру вашего ключа, вашему серверу или локальному движку), затем удаляется. DailyFixer не хранит фото. Перед первым фото облачному провайдеру приложение называет его. Описание еды, которое вы вводите или произносите, отправляется как обычный запрос.
+
+## Необязательно: штрихкоды продуктов
+С версии 0.6.2 можно сканировать штрихкод на упаковке. Изображение с камеры распознаётся **на устройстве** (Google ML Kit на Android, Apple Vision на iPhone и Mac) и никуда не отправляется. Если продукта ещё нет в ваших записях о еде, приложение запрашивает его у [Open Food Facts](https://world.openfoodfacts.org): в запросе только цифры штрихкода, название и версия приложения (без учётной записи, идентификатора устройства и других данных). Open Food Facts получает IP-адрес и время, как при любом посещении сайта ([политика конфиденциальности Open Food Facts](https://world.openfoodfacts.org/privacy)). Данные о продуктах Open Food Facts публикует по лицензии Open Database License. Если продукт вводится вручную, ничего не отправляется.
 
 ## Голосовой ввод
 Способ распознавания выбирается для каждого устройства (Настройки → Язык и голос):
