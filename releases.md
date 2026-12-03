@@ -18,6 +18,8 @@ Android APKs and the Windows zip. [Files for 0.6.2]({{ gh }}/v0.6.2). On Android
 - Protein, carbs and fat take one decimal: "12.5" or "12,5", shown with the decimal sign of the app language, also in totals and stats. Targets stay whole grams.
 - Devices on 0.6.1 or older stop syncing with an updated device until they are updated too (the database changed).
 
+## 0.6.1 · 27 November 2026 {#v061}
+
 
 Android APKs, the Windows zip, Mac (zip, DMG) and iPhone/iPad (.ipa). [Files for 0.6.1]({{ gh }}/v0.6.1) · Mac and iPhone: [Mac & iPhone]({{ '/apple/' | relative_url }}). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates; on Mac, 0.4.0 and later (**Download and install**); on iPhone, SideStore → Update.
 
