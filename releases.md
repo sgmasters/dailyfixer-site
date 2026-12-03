@@ -9,14 +9,14 @@ New versions first. Downloads: [Download page]({{ '/download/' | relative_url }}
 
 ## 0.6.3 · 3 December 2026 {#v063}
 
-Android APKs and the Windows zip. [Files for 0.6.3]({{ gh }}/v0.6.3). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone stay on [0.6.1](#v061) for now.
+Android APKs, the Windows zip, Mac (zip, DMG) and iPhone/iPad (.ipa). [Files for 0.6.3]({{ gh }}/v0.6.3) · Mac and iPhone: [Mac & iPhone]({{ '/apple/' | relative_url }}). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates; on Mac, 0.4.0 and later (**Download and install**); on iPhone, SideStore → Update.
 
 **Fixed**
 - Scanning a product you logged before showed slightly wrong values per 100 g when the earlier portion was small (Nutella after 15 g: protein 6 g instead of 6.3). The values from the pack are now kept on the device; if you corrected the entry yourself, your numbers are used.
 
 ## 0.6.2 · 3 December 2026 {#v062}
 
-Android APKs and the Windows zip. [Files for 0.6.2]({{ gh }}/v0.6.2). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates. Mac and iPhone stay on [0.6.1](#v061) for now.
+Android APKs, the Windows zip, Mac (zip, DMG) and iPhone/iPad (.ipa). [Files for 0.6.2]({{ gh }}/v0.6.2) · Mac and iPhone: [Mac & iPhone]({{ '/apple/' | relative_url }}). On Android and Windows, 0.3.1 and later offer this update in Settings → About → Updates; on Mac, 0.4.0 and later (**Download and install**); on iPhone, SideStore → Update.
 
 **Added**
 - **Barcodes for packaged food.** The barcode button on the Food card, in the add sheet and on the Food screen: point the camera at the pack and the product, brand and values per 100 g come up; pick the pack serving or 100 g, or type the grams, and tap **Save**. Works with a barcode in a gallery photo (**From photo**), and on Windows and Linux by typing the digits. Product data comes from Open Food Facts (only the barcode is sent); a product you logged before is found in your own entries, even offline. Unknown product: **Enter from label**. [Barcodes]({{ '/guide/food/' | relative_url }}#barcodes)
